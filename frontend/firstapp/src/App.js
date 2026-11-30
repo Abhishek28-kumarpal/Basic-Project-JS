@@ -38,8 +38,8 @@ let someobj={
     <button onClick={removeValue}>Remove value: {counter}</button>
     <p>footer: {counter}</p> */}
     {/* <App2/> */}
-    <Card username ="abhishekpal" />
-    <Card myobj={someobj.age} />  
+    <Card username ="abhishekpal"/>
+    <Card myobj={someobj.age}/>  
   
     </>
   );
