@@ -3,7 +3,6 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 
 
-
 // import App2 from './App2';
 // import Card from './components/Card';
 import App from './App';
@@ -13,6 +12,7 @@ root.render(
 
   <> {/* fragements  */}
      {/* <Card/> */}
+
 
     {/* <App2/> */}
     <App/>
